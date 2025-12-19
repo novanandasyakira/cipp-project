@@ -1,0 +1,5 @@
+declare module '@ai-sdk/google'
+declare module '@tanstack/react-start'
+declare module 'ai'
+declare module '@/middleware/auth-middleware'
+declare module './annotate-gen-fn'
